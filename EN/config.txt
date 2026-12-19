@@ -1,0 +1,8 @@
+# This file contains the required variables
+repo = user/nameRepo
+token = yourToken
+labels = yourLabel
+prefixes = namesCarpet,nameCarpet2
+download_folder = C:/Users/Usuario/Downloads
+wait_seconds = 20
+history = downloaded_files.txt
